@@ -1,0 +1,16 @@
+React is a library.
+#These are core topic that we need to learn in the react.
+- core of react like state or UI manipulation , SJX(it is like writing html in javascript)
+-reusing of components (props- that we learn object in the js)
+-how to Propogate change (Hooks)
+
+# Additional addon to react
+- router (react don't have router)
+-state management (React don't have state management)
+             - Redux toolkit, zustand, context api
+
+# After React 
+react is not a complete solution in most case 
+         -- no seo, browser rendering of js, no by default routing
+#framework
+nextjs(frontend and backend can be written in nextjs)
